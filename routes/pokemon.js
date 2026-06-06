@@ -2,9 +2,8 @@ const express = require("express");
 const router = express.Router();
 const request = require("request");
 
-const randomId = Math.floor(Math.random() * 151) + 1;
-
 router.get("/", (req, res) => {
+  const randomId = Math.floor(Math.random() * 151) + 1;
   request(
     `https://pokeapi.co/api/v2/pokemon/${randomId}`,
     (error, response, body) => {
