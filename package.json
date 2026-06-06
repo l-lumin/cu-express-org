@@ -1,0 +1,24 @@
+{
+  "name": "myapp",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node ./bin/www"
+  },
+  "dependencies": {
+    "body-parser": "~2.2.2",
+    "cookie-parser": "~1.4.7",
+    "cors": "^2.8.6",
+    "debug": "~4.4.3",
+    "dotenv": "^17.4.2",
+    "express": "~5.2.1",
+    "jade": "~1.11.0",
+    "mongodb": "^7.2.0",
+    "morgan": "~1.11.0",
+    "request": "^2.88.2",
+    "serve-favicon": "~2.5.1"
+  },
+  "volta": {
+    "node": "24.16.0"
+  }
+}
