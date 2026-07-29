@@ -17,8 +17,5 @@
     "morgan": "~1.11.0",
     "request": "^2.88.2",
     "serve-favicon": "~2.5.1"
-  },
-  "volta": {
-    "node": "24.16.0"
   }
 }
